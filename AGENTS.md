@@ -14,6 +14,7 @@ LiteLLM Proxy Docker image, published as `dockette/litellm`.
 ## Conventions
 
 - The image only adds `pip` and Pillow to the upstream image. Keep it that way.
+- Upstream runs as `nonroot`. The `Dockerfile` uses `root` only to install packages, then switches back.
 - Do not override the upstream entrypoint, command, workdir or exposed port.
 - The upstream version is pinned by `LITELLM_VERSION` in `VERSION`. CI and the
   Makefile pass it as a build arg; the `ARG LITELLM_VERSION` default in the
