@@ -24,7 +24,7 @@ client. This image fills all three gaps.
 
 ## Features
 
-- LiteLLM Proxy `v1.111.0`
+- LiteLLM Proxy `v1.113.2`
 - Python 3.13 (upstream virtualenv at `/app/.venv`)
 - `pip` installed and upgraded, so you can add packages at runtime
 - Pillow preinstalled (JPEG, PNG, WEBP, AVIF, GIF and TIFF)
@@ -67,12 +67,12 @@ The working directory is `/app`. The user is `nonroot` (uid 65532), same as upst
 
 | Version | Release |
 |---------|---------|
-| `dockette/litellm:v1.111.0-YYYY.MM.DD` | LiteLLM `v1.111.0` in release `YYYY.MM.DD`; pin this one |
-| `dockette/litellm:v1.111.0` | latest release with LiteLLM `v1.111.0` |
+| `dockette/litellm:v1.113.2-YYYY.MM.DD` | LiteLLM `v1.113.2` in release `YYYY.MM.DD`; pin this one |
+| `dockette/litellm:v1.113.2` | latest release with LiteLLM `v1.113.2` |
 | `dockette/litellm:YYYY.MM.DD` | release `YYYY.MM.DD` |
 | `dockette/litellm:latest` | latest build of `master` |
 
-All versions build on `ghcr.io/berriai/litellm:v1.111.0`. Pillow is installed at build time and is not pinned, so a
+All versions build on `ghcr.io/berriai/litellm:v1.113.2`. Pillow is installed at build time and is not pinned, so a
 rebuild can ship a newer Pillow. Releases are listed on [GitHub](https://github.com/dockette/litellm/releases).
 
 ## Development
